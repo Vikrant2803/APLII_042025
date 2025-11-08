@@ -1,0 +1,9 @@
+/* src/components/Navbar.css */
+
+.MuiAppBar-root {
+  background-color: #0d47a1; /* Darker blue */
+}
+
+.MuiButton-root {
+  text-transform: none; /* Prevent uppercase buttons */
+}

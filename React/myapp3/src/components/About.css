@@ -1,0 +1,16 @@
+/* src/components/About.css */
+
+.about-container {
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.about-container h4 {
+  margin-bottom: 20px;
+}
+
+.about-container p {
+  max-width: 800px;
+  margin: auto;
+  line-height: 1.6;
+}

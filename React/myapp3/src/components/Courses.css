@@ -1,0 +1,17 @@
+/* src/components/Courses.css */
+
+.courses-container {
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.courses-container h4 {
+  margin-bottom: 30px;
+}
+
+.MuiCard-root {
+  min-height: 150px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
